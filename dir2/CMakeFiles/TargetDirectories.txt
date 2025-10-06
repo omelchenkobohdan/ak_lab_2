@@ -1,0 +1,4 @@
+/home/bohdan/lab2/dir2/CMakeFiles/calc.dir
+/home/bohdan/lab2/dir2/CMakeFiles/main.dir
+/home/bohdan/lab2/dir2/CMakeFiles/edit_cache.dir
+/home/bohdan/lab2/dir2/CMakeFiles/rebuild_cache.dir
